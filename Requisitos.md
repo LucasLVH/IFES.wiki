@@ -1,4 +1,4 @@
-## Requisitos Formais(Histórias de Usuário)
+## Requisitos Funcionais(Histórias de Usuário)
 |Identificador|Descrição|Prioridade|Depende de|
 |-------------|---------|----------|----------|
 |RF01|Eu, como estudante, gostaria de receber um e-mail informando quando o edital estiver disponível, com a confirmação da inscrição em vaga de monitoria e resultado da seleção, para não perder a opotunidade.|Must|n/a|
@@ -10,22 +10,24 @@
 |RF07|Eu, como diretor, de ensino preciso saber a presença dos monitores para definir pagamento.|Should|n/a|
 |RF08|Eu, como aluno, gostaria de saber quais são os horários de monitoria para poder participar.|Should|n/a|
 
-## Requisitos Não-Formais
+## Requisitos Não-Funcionais
 |Identificador|Descrição|Categoria|Escopo|Prioridade|
 |-------------|---------|---------|------|----------|
 |RNF01|O sistema deve retornar resposta em 3(três) segundos.|Performasse|Aplicação|Must|
 |RNF02|O sistema deve funcionar nos principais navegadores de internet.|Usabilidade|Aplicação|Must|
 |RNF03|O sistema tem que funcionar 24 horas por dia.|Disponibilidade|Aplicação|Must|
 |RNF04|O usuário deverá em menos de 5 cliques conseguir encontrar o que procura.|Facilidade de Aprendizado|Aplicação|Must|
+|RNF05|O sistema tem que pedir dados do sistema academico do IFES como materias concluidas e coeficiente de rendimento.|Disponibilidade|Sistema|Must|
 
 ## Regras de Negócio
 |Identificador|Descrição|Prioridade|Depende de|
 |-------------|---------|----------|----------|
-|RN01|A extensão deve seguir o padrão estabelecido pelo sistema acadêmico do ifes. |Must|n/a|
+|RN01|A extensão deve seguir o layout padrão estabelecido pelo sistema acadêmico do ifes. |Must|n/a|
 |RN02|Existe uma quantidade máxima de monitores, estabelecida pela administração do IFES.|Must|n/a|
 |RN03|As vagas de monitores estão divididas entre todos os curso e um conjunto livre. |Must|RN02|
 |RN04|A Administração do IFES determina a quantidade de monitores para cada curso. |Must|RN02|
 |RN05|Cada aluno somente pode se inscrever em somente uma monitoria. |Must|n/a|
-|RN06|Um aluno somente pode ser inscreve se ele já tiver feito a matéria. |Must|n/a|
+|RN06|Um aluno somente pode ser inscreve se ele já tiver feito a matéria e ter sido aprovado. |Must|n/a|
 |RN07|O professor pode pedir mais de um monitor para uma materia.|Must|n/a|
+|RN08|O monitor é obrigado a registrar a sua prensença.|Must|n/a|
 
