@@ -11,3 +11,5 @@ O campus tem uma quantidade máxima de vagas para monitores, estabelecido pelo p
 Não qualquer proibição que impeça que haja mais de um monitor para uma mesma matéria de um curso sendo a quantidade determinada por vontade do professor e permissão do diretor de ensino.
 
 Os alunos somente visualizaram matérias em que podem se inscrever isto é, se são do seu curso e já a concluiram.
+
+Alunos, professores, diretores podem enviar mensagens entre eles, sendo que mensagens são compostas por titulo, conteudo e destinatario, este sendo a matricula.
