@@ -6,9 +6,10 @@
 |RF03|Eu, como professor, gostaria de poder requisitar monitores para as matérias que leciono pois eles ajudaram meus alunos.|Must|n/a|
 |RF04|Eu, como aluno, gostaria de saber quais são as vagas de monitoria que estão disponíveis para poder me candidatar.|Must|RF01|
 |RF05|Eu, como professor, gostaria de saber quais alunos se inscreveram para a minha matéria para que possa avaliá-los.|Must|RF01|
-|RF06|Eu, como aluno, gostaria de um canal para enviar mensagens para o professor para assim sanar duvidas.|Should|n/a|
-|RF07|Eu, como monitor, preciso registrar a minha presença para receber definir pagamento.|Should|n/a|
-|RF08|Eu, como aluno, gostaria de saber quais são os horários de monitoria para poder participar.|Should|n/a|
+|RF06|Eu, como cliente, gostaria de um canal para enviar mensagens para outos clientes.|Must|n/a|
+|RF07|Eu, como monitor, preciso registrar a minha presença para receber definir pagamento.|Must|n/a|
+|RF08|Eu, como cliente, gostaria de saber quais são os horários de monitoria para poder participar.|Must|n/a|
+|RF09|Eu, como diretor, gostaria de poder estabelecer um periodo em que os alunos poderam se inscrever para vagas de monitores.|Should|n/a|
 
 ## Requisitos Não-Funcionais
 |Identificador|Descrição|Categoria|Escopo|Prioridade|
@@ -30,4 +31,5 @@
 |RN06|Um aluno somente pode ser inscreve se ele já tiver feito a matéria e ter sido aprovado. |Must|n/a|
 |RN07|O professor pode pedir mais de um monitor para uma materia.|Must|n/a|
 |RN08|O monitor é obrigado a registrar a sua presença.|Must|n/a|
+
 
