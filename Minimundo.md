@@ -13,3 +13,4 @@ Não qualquer proibição que impeça que haja mais de um monitor para uma mesma
 Os alunos somente visualizaram matérias em que podem se inscrever isto é, se são do seu curso e já a concluiram.
 
 Alunos, professores, diretores podem enviar mensagens entre eles, sendo que mensagens são compostas por titulo, conteudo e destinatario, este sendo a matricula.
+
