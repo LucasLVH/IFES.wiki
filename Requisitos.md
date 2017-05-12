@@ -29,5 +29,5 @@
 |RN05|Cada aluno somente pode se inscrever em somente uma monitoria. |Must|n/a|
 |RN06|Um aluno somente pode ser inscreve se ele já tiver feito a matéria e ter sido aprovado. |Must|n/a|
 |RN07|O professor pode pedir mais de um monitor para uma materia.|Must|n/a|
-|RN08|O monitor é obrigado a registrar a sua prensença.|Must|n/a|
+|RN08|O monitor é obrigado a registrar a sua presença.|Must|n/a|
 
