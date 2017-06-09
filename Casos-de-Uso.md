@@ -3,21 +3,21 @@
 ### O professor cria um mensagem informando a matéria requisitada, quantidade de vagas e se existe alguma observação.
 ### O sistema envia essa mensagem ao diretor.
  
-Casos de uso horário monitoria
-Fluxo de evento normal:
-O sistema busca o horário registrado de cada monitor deste semestre e exibe o resultado.
+# Casos de uso horário monitoria
+## Fluxo de evento normal:
+### O sistema busca o horário registrado de cada monitor deste semestre e exibe o resultado.
  
-Casos de uso registrar atendimento
-Fluxo de evento normal:
-O monitor deve informar: data, hora de início, hora de término, conteúdo e matrícula dos participantes.[Exceção 1]
-O sistema registra o atendimento.
-Fluxo de evento de exceção:
-      1.   Exceção 1: A(s) matrícula(s) não existe(m).
-O sistema de informar ao monitor sobre o problema.
-Retorna ao passo 1.
+# Casos de uso registrar atendimento
+## Fluxo de evento normal:
+### O monitor deve informar: data, hora de início, hora de término, conteúdo e matrícula dos participantes.[Exceção 1]
+### O sistema registra o atendimento.
+##Fluxo de evento de exceção:
+###       1.   Exceção 1: A(s) matrícula(s) não existe(m).
+### O sistema de informar ao monitor sobre o problema.
+### Retorna ao passo 1.
  
-Casos de uso inscrever para vaga
-Fluxo de evento normal:
+# Casos de uso inscrever para vaga
+## Fluxo de evento normal:
  
 Cadastro para vaga
 O sistema exibe todas as vagas disponíveis. (RN06)
