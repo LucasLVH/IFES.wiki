@@ -19,9 +19,7 @@
 # Casos de uso inscrever para vaga
 ## Fluxo de evento normal:
 
-|-------------|---------|----------|----------|
-|RF01||Must|n/a|
-
+|Fluxo| Passos |
 |-------------|---------|
 |Cadastro para vaga|O aluno seleciona a vaga e confirma a opção.[Exceção 1](RN05)
 O sistema envia mensagem para o diretor de ensino informando a matrícula(do aluno) com a vaga pretendida.
