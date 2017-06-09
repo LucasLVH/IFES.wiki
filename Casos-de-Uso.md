@@ -18,7 +18,7 @@
  
 # Casos de uso inscrever para vaga
 ## Fluxo de evento normal:
-|Identificador|Descrição|Prioridade|Depende de|
+
 |-------------|---------|----------|----------|
 |RF01||Must|n/a|
 
