@@ -21,8 +21,7 @@
 
 |Fluxo| Passos |
 |-------------|---------|
-|Cadastro para vaga|O aluno seleciona a vaga e confirma a opção.[Exceção 1](RN05)
-O sistema envia mensagem para o diretor de ensino informando a matrícula(do aluno) com a vaga pretendida.
+|Cadastro para vaga|O aluno seleciona a vaga e confirma a opção.[Exceção 1](RN05) /n O sistema envia mensagem para o diretor de ensino informando a matrícula(do aluno) com a vaga pretendida.
 O sistema envia mensagem para o aluno informa a confirmação na vaga.
 O sistema envia mensagem para o professor, que requisitou aquela vaga, informando a matrícula do aluno.|
 
