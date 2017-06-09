@@ -25,16 +25,11 @@
 |Cadastro para vaga|2. O sistema envia mensagem para o diretor de ensino informando a matrícula(do aluno) com a vaga pretendida. |
 |Cadastro para vaga|3. O sistema envia mensagem para o aluno informa a confirmação na vaga.|
 |Cadastro para vaga|4. O sistema envia mensagem para o professor, que requisitou aquela vaga, informando a matrícula do aluno.|
+|Alteração de inscrição|O aluno seleciona a nova vaga de monitoria.|
+|Alteração de inscrição|O sistema envia mensagem para o aluno informando a alteração.|
+|Cancelamento de inscrição|O sistema apaga o cadastro do aluno.|
+|Cancelamento de inscrição|O sistema envia mensagem para o aluno informando o cancelamento do processo.|
 
-
-
-Alteração de inscrição
-O aluno seleciona a nova vaga de monitoria.
-O sistema envia mensagem para o aluno informando a alteração.
-
-Cancelamento de inscrição
-O sistema apaga o cadastro do aluno.
-O sistema envia mensagem para o aluno informando o cancelamento do processo.
  
 ## Fluxo de evento de exceção:
  
