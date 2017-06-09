@@ -13,8 +13,8 @@
 ### 2. O sistema registra o atendimento.
 ## Fluxo de evento de exceção:
 ### 1.   Exceção 1: A(s) matrícula(s) não existe(m).
-### 2.O sistema de informar ao monitor sobre o problema.
-### 3.Retorna ao passo 1.
+### a.O sistema de informar ao monitor sobre o problema.
+### b.Retorna ao passo 1.
  
 # Casos de uso inscrever para vaga
 ## Fluxo de evento normal:
@@ -32,7 +32,11 @@
 
  
 ## Fluxo de evento de exceção:
- 
+|Fluxo| Passos |
+|-------------|---------| 
+|Cadastro para vaga| 2.  Exceção 1: O aluno selecionou 2 ou mais vagas.|
+|Cadastro para vaga| a.  O sistema informa que somente é possível uma seleção.|
+|Cadastro para vaga| b.  Retorna ao passo 2.|
 Cadastro para vaga
   2.  Exceção 1: O aluno selecionou 2 ou mais vagas.
 O sistema informa que somente é possível uma seleção.
