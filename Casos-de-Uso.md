@@ -18,13 +18,14 @@
  
 # Casos de uso inscrever para vaga
 ## Fluxo de evento normal:
- 
-Cadastro para vaga
-O sistema exibe todas as vagas disponíveis. (RN06)
-O aluno seleciona a vaga e confirma a opção.[Exceção 1](RN05)
+
+|-------------|---------|
+|Cadastro para vaga|O aluno seleciona a vaga e confirma a opção.[Exceção 1](RN05)
 O sistema envia mensagem para o diretor de ensino informando a matrícula(do aluno) com a vaga pretendida.
 O sistema envia mensagem para o aluno informa a confirmação na vaga.
-O sistema envia mensagem para o professor, que requisitou aquela vaga, informando a matrícula do aluno.
+O sistema envia mensagem para o professor, que requisitou aquela vaga, informando a matrícula do aluno.|
+
+
 
 Alteração de inscrição
 O aluno seleciona a nova vaga de monitoria.
