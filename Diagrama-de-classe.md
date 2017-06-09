@@ -1,1 +1,1 @@
-![](https://github.com/LucasLVH/IFES/blob/master/classDiagram.png)
+![](https://github.com/LucasLVH/IFES/blob/master/classDiagram2.png)
