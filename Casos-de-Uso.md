@@ -20,7 +20,7 @@
 ## Fluxo de evento normal:
 |Identificador|Descrição|Prioridade|Depende de|
 |-------------|---------|----------|----------|
-|RF01|Eu, como estudante, gostaria de ser notificado informando quando o edital estiver disponível, com a confirmação da inscrição em vaga de monitoria e resultado da seleção, para não perder a oportunidade.|Must|n/a|
+|RF01||Must|n/a|
 
 |-------------|---------|
 |Cadastro para vaga|O aluno seleciona a vaga e confirma a opção.[Exceção 1](RN05)
