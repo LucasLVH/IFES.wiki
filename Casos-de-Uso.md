@@ -1,7 +1,7 @@
-Casos de uso requisitar monitor
-Fluxo de evento normal:
-O professor cria um mensagem informando a matéria requisitada, quantidade de vagas e se existe alguma observação.
-O sistema envia essa mensagem ao diretor.
+# Casos de uso requisitar monitor
+## Fluxo de evento normal:
+### O professor cria um mensagem informando a matéria requisitada, quantidade de vagas e se existe alguma observação.
+### O sistema envia essa mensagem ao diretor.
  
 Casos de uso horário monitoria
 Fluxo de evento normal:
