@@ -1,20 +1,20 @@
 # Casos de uso requisitar monitor
 ## Fluxo de evento normal:
-### O professor cria um mensagem informando a matéria requisitada, quantidade de vagas e se existe alguma observação.
-### O sistema envia essa mensagem ao diretor.
+### 1. O professor cria um mensagem informando a matéria requisitada, quantidade de vagas e se existe alguma observação.
+### 2. O sistema envia essa mensagem ao diretor.
  
 # Casos de uso horário monitoria
 ## Fluxo de evento normal:
-### O sistema busca o horário registrado de cada monitor deste semestre e exibe o resultado.
+### 1.O sistema busca o horário registrado de cada monitor deste semestre e exibe o resultado.
  
 # Casos de uso registrar atendimento
 ## Fluxo de evento normal:
-### O monitor deve informar: data, hora de início, hora de término, conteúdo e matrícula dos participantes.[Exceção 1]
-### O sistema registra o atendimento.
+### 1. O monitor deve informar: data, hora de início, hora de término, conteúdo e matrícula dos participantes.[Exceção 1]
+### 2. O sistema registra o atendimento.
 ## Fluxo de evento de exceção:
-###       1.   Exceção 1: A(s) matrícula(s) não existe(m).
-### O sistema de informar ao monitor sobre o problema.
-### Retorna ao passo 1.
+### 1.   Exceção 1: A(s) matrícula(s) não existe(m).
+### 2.O sistema de informar ao monitor sobre o problema.
+### 3.Retorna ao passo 1.
  
 # Casos de uso inscrever para vaga
 ## Fluxo de evento normal:
@@ -40,17 +40,17 @@ Retorna ao passo 2.
  
 # Casos de uso cadastrar monitor
 ## Fluxo de evento normal:
-### O diretor insere no sistema um novo monitor, passando 
+### 1. O diretor insere no sistema um novo monitor, passando 
  
 # Casos de uso enviar mensagem
 ## Fluxo de evento normal:
-### O remetente informa: destinatário(s), título, conteúdo.[Exceção 1]
-### O sistema envia a mensagem a todos os destinatários.
+### 1. O remetente informa: destinatário(s), título, conteúdo.[Exceção 1]
+### 2.O sistema envia a mensagem a todos os destinatários.
  
 ## Fluxo de evento de exceção:
 ### Exceção 1: O destinatário não existe
-### O sistema de informar ao cliente sobre o problema.
-### Retorna ao passo 1.
+### 1. O sistema de informar ao cliente sobre o problema.
+### 2. Retorna ao passo 1.
  
 # Casos de uso escolher monitor
 ## Fluxo de evento normal:
