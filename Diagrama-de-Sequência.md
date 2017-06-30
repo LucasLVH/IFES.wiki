@@ -1,0 +1,1 @@
+![](https://github.com/LucasLVH/IFES/blob/master/Diagram_Interacao(InscreverVaga).png)
