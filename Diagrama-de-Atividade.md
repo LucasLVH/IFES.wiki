@@ -1,1 +1,0 @@
-![](https://github.com/LucasLVH/IFES/blob/master/diagrama%20de%20atividade(inscri%C3%A7%C3%A3o.png)

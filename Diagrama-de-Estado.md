@@ -1,0 +1,1 @@
+![](https://github.com/LucasLVH/IFES/blob/master/diagrama%20de%20estado(Aluno).png)
