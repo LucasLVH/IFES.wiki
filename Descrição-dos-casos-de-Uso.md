@@ -11,7 +11,7 @@
 
 # Casos de uso registrar presença
 ## Fluxo de evento normal:
- 1. O monitor informa os dados.[Exceção 1]
+ 1. O monitor informa:dia,hora_inicio,hora_fim,assunto e alunos participantes.[Exceção 1]
  2. O sistema registra o atendimento.
 ## Fluxo de evento de exceção:
  1.   Exceção 1: A(s) matrícula(s) não existe(m).
@@ -57,6 +57,22 @@
 ## Fluxo de evento normal:
  1. O diretor define as datas.
  2. O sistema informa aos professores, sobre a abertura de requisições, e informa aos alunos sobre a inscrição para vagas.
+
+# Caso de uso avaliar monitor
+## Fluxo de evento normal:
+ 1. O aluno informa: a nota e o comentário.
+ 
+# Caso de uso consultar matéria.
+## Fluxo de evento normal
+ 1. O sistema de monitoria informa a matricula do aluno.[Exceção 1]
+## Fluxo de exceção
+ Exceção 1.a: Falha ao obter informações.
+ 1a.1 O sistema informa ao usuário o problema.
+ 1a.2 O sistema termina o processo.
+
+# Caso de uso gerar relatório.
+## Fluxo de evento normal
+ 1. O sistema informa ao diretor os relatórios.
 
 # Casos de uso Cadastrais
 |Caso de uso| Ações | Detalhes |
