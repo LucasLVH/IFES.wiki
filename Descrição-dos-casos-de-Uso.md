@@ -24,7 +24,7 @@
 |Fluxo| Passos |
 |-------------|---------|
 |Cadastro para vaga|1. O aluno seleciona a vaga e confirma a opção.[Exceção 1]{RN05}  |
-|Cadastro para vaga|2. O sistema envia mensagem para o diretor de ensino informando a matrícula(do aluno) com a vaga pretendida. |
+|                  |2. O sistema envia mensagem para o diretor de ensino informando a matrícula(do aluno) com a vaga pretendida. |
 |Cadastro para vaga|3. O sistema envia mensagem para o aluno informa a confirmação na vaga.|
 |Cadastro para vaga|4. O sistema envia mensagem para o professor, que requisitou aquela vaga, informando a matrícula do aluno.|
 |Alteração de inscrição|1. O aluno seleciona a nova vaga de monitoria.|
