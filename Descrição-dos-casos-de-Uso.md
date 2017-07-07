@@ -25,18 +25,18 @@
 |-------------|---------|
 |Cadastro para vaga|1. O aluno seleciona a vaga e confirma a opção.[Exceção 1]{RN05}  |
 |                  |2. O sistema envia mensagem para o diretor de ensino informando a matrícula(do aluno) com a vaga pretendida. |
-|Cadastro para vaga|3. O sistema envia mensagem para o aluno informa a confirmação na vaga.|
-|Cadastro para vaga|4. O sistema envia mensagem para o professor, que requisitou aquela vaga, informando a matrícula do aluno.|
+||3. O sistema envia mensagem para o aluno informa a confirmação na vaga.|
+||4. O sistema envia mensagem para o professor, que requisitou aquela vaga, informando a matrícula do aluno.|
 |Alteração de inscrição|1. O aluno seleciona a nova vaga de monitoria.|
-|Alteração de inscrição|2. O sistema envia mensagem para o aluno informando a alteração.|
+||2. O sistema envia mensagem para o aluno informando a alteração.|
 |Cancelamento de inscrição|1. O sistema apaga o cadastro do aluno.|
-|Cancelamento de inscrição|2. O sistema envia mensagem para o aluno informando o cancelamento do processo.|
+||2. O sistema envia mensagem para o aluno informando o cancelamento do processo.|
 ## Fluxo de evento de exceção:
 |Fluxo| Passos |
 |-------------|---------| 
 |Cadastro para vaga| 2.  Exceção 1: O aluno selecionou 2 ou mais vagas.|
-|Cadastro para vaga| a.  O sistema informa que somente é possível uma seleção.|
-|Cadastro para vaga| b.  Retorna ao passo 2.|
+|| a.  O sistema informa que somente é possível uma seleção.|
+|| b.  Retorna ao passo 2.|
   
 # Casos de uso enviar mensagem
 ## Fluxo de evento normal:
