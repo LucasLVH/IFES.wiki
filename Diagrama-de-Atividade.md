@@ -1,1 +1,1 @@
-![](https://github.com/LucasLVH/IFES/blob/master/diagrama%20de%20atividade(inscricao.png)
+![](https://github.com/LucasLVH/IFES/blob/master/diagrama%20de%20atividade(inscricao).png)
