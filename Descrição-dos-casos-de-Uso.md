@@ -4,14 +4,14 @@
  2. O sistema envia essa mensagem ao diretor.
  
 
-# Casos de uso horário monitoria
+# Casos de uso visualizar horário
 ## Fluxo de evento normal:
  1.O sistema busca o horário registrado de cada monitor deste semestre e exibe o resultado.
  
 
-# Casos de uso registrar atendimento
+# Casos de uso registrar presença
 ## Fluxo de evento normal:
- 1. O monitor deve informar: data, hora de início, hora de término, conteúdo e matrícula dos participantes.[Exceção 1]
+ 1. O monitor informa os dados.[Exceção 1]
  2. O sistema registra o atendimento.
 ## Fluxo de evento de exceção:
  1.   Exceção 1: A(s) matrícula(s) não existe(m).
@@ -19,7 +19,7 @@
  b.Retorna ao passo 1.
  
 
-# Casos de uso inscrever para vaga
+# Casos de uso inscrever vaga
 ## Fluxo de evento normal:
 |Fluxo| Passos |
 |-------------|---------|
@@ -37,36 +37,34 @@
 |Cadastro para vaga| 2.  Exceção 1: O aluno selecionou 2 ou mais vagas.|
 |Cadastro para vaga| a.  O sistema informa que somente é possível uma seleção.|
 |Cadastro para vaga| b.  Retorna ao passo 2.|
-
- 
-# Casos de uso cadastrar monitor
-## Fluxo de evento normal:
- 1. O diretor insere no sistema um novo monitor, passando a matricula do aluno.
- 
-
+  
 # Casos de uso enviar mensagem
 ## Fluxo de evento normal:
  1. O remetente informa: destinatário(s), título, conteúdo.[Exceção 1]
  2. O sistema envia a mensagem a todos os destinatários.
 ## Fluxo de evento de exceção:
- Exceção 1: O destinatário não existe
- 1. O sistema informa ao cliente sobre o problema.
- 2. Retorna ao passo 1.
+ Exceção 1.a: O destinatário não existe
+ 1a.1 O sistema informa ao cliente sobre o problema.
+ 1a.2 Retorna ao passo 1.
  
 
 # Casos de uso escolher monitor
 ## Fluxo de evento normal: 
  1. O professor informa ao sistema qual é o candidato escolhido.
- 2. O sistema informa ao direto qual é o aluno a ser cadastrado, como monitor.
- 
+ 2. incluir caso de uso cadastrar monitor. 
 
-# Casos de uso abrir inscrições
+# Caso de uso abrir processo seletivo.
 ## Fluxo de evento normal:
- 1. O diretor determina o dia e duração do evento.
- 2. O sistema envia mensagem para os alunos, informando a abertura de inscrições.
- 
+ 1. O diretor define as datas.
+ 2. O sistema informa aos professores, sobre a abertura de requisições, e informa aos alunos sobre a inscrição para vagas.
 
-# Casos de uso abrir pedidos
-## Fluxo de evento normal:
- 1. O diretor determina o dia e duração do evento.
- 2. O Sistema envia mensagem para os professores, informando a abertura.
+# Casos de uso Cadastrais
+|Caso de uso| Ações | Detalhes |
+|-------------|---------|---------|
+|Cadastra matéria | I,A,C | [I] Informar: Nome,periodoNecessário, curso.[E,A] Não é possível se houver turma em andamento.|
+|Cadastra diretor | I,A,C  | [I] informar: nome,email,matricula.  |
+|Cadastra professor| I,A,C  | [I]informar: nome,email,matricula.  |
+|Cadastra monitor| I,A,C  | [I] informar: aluno?(nome,email,matricula,semestreEntrada),horario |
+|Cadastra aluno| I,A,C  | [I] informar:nome,email,matricula,semestreEntrada  |
+|Cadastra turma| I,A,C  | [I] informar: semestre, e materia  |
+|Cadastra curso| I,A,C  | [I] informar: diretor,nome, horario  |
